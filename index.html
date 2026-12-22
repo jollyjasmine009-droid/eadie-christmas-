@@ -412,12 +412,37 @@ footer {
 const gifts = {
   eadiePlaylist: {
     title: "eadie's playlist ♡",
-    text: "your personal playlist will go here."
+    html: `
+      <div class="playlist-embed">
+        <iframe
+          style="border-radius:12px"
+          src="https://open.spotify.com/embed/playlist/5LkyK6zb0ELg2JWCNvdF8U?utm_source=generator"
+          width="100%"
+          height="352"
+          frameBorder="0"
+          allowfullscreen=""
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+      </div>
+    `
   },
-
   christmasPlaylist: {
     title: "our christmas playlist 🎄",
-    text: "our shared christmas playlist will go here."
+    html: `
+      <div class="playlist-embed">
+        <iframe
+          style="border-radius:12px"
+          src="https://open.spotify.com/embed/playlist/6iWRCjLn5mcFmejzwgNK15?utm_source=generator"
+          width="100%"
+          height="352"
+          frameBorder="0"
+          allowfullscreen=""
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+      </div>
+    `
   },
 
   letter: {
